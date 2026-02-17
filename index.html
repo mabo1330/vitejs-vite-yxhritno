@@ -1,10 +1,28 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>ART LOG</title>
+    
+    <!-- デザインツール (Tailwind CSS) をここで確実に読み込む -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- フォント (Inter / Noto Sans JP) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+      /* 基本設定 */
+      body {
+        margin: 0;
+        font-family: 'Inter', 'Noto Sans JP', sans-serif;
+        background-color: #f8fafc; /* 背景色: Slate-50 */
+        color: #0f172a; /* 文字色: Slate-900 */
+      }
+      /* スクロールバーを隠す */
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
   </head>
   <body>
     <div id="root"></div>
